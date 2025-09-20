@@ -53,6 +53,3 @@ Después de conectarse, el programa preguntará si deseas elegir otra conexión.
 Seleccione una opcion: 2
 Conectado a MariaDB de DESARROLLO en dev.db.servidor:3306/dev_db
 Desea elegir otra conexion? (s/n): s
-Agrega la configuración en ConfigConexion.
-
-Añade la nueva opción en ProveedorFabrica y en el menú.
